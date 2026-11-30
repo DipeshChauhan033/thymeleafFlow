@@ -1,0 +1,33 @@
+
+# Private configuration
+src/main/resources/application.properties
+src/main/resources/application.yml
+src/main/resources/application.yaml
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Compiled files
+target/
+build/
+*.class
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Eclipse generated files
+.factorypath
+
+# Spring Boot help file (optional)
+HELP.md
