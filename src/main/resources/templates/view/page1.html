@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout" layout:decorate="~{layout/base}">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" th:href="@{/css/page1.css}">
+<title>Insert title here</title>
+</head>
+<body>
+	<section layout:fragment="content">
+	 	<h2>This is My Page1</h2>
+	 	<h5 th:text="${msg}"></h5>
+	 	
+	 	<ul>
+	 		<!-- <li th:each="item : ${list}" th:text="${item}"> -->
+	 		<li th:each="item : ${list}" >
+	 			<span th:if="${item=='Divy'}" th:text="${item+'**'}" ></span>
+	 			<span th:unless="${item=='Divy'}" th:text="${item}"></span>
+	 		</li>
+	 	</ul>
+	 	
+	 	<img alt="" th:src="@{/images/img1.png}">
+	 </section>	
+</body>
+</html>
+
+
