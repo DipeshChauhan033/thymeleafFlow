@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<h1 th:text="${submitMsg}"></h1>
+	<form th:action="@{/test/form}" method="post" th:object="${user}">
+	<br><br>
+	
+		<span th:if="${#fields.hasErrors()}" th:errors="*{name}" ></span>
+		<input type="text" placeholder="Enter Name" th:field="*{name}"><br><br>
+		<span th:if="${#fields.hasErrors()}" th:errors="*{mobileNo}" ></span>
+		<input type="text" placeholder="Enter Mobile No" th:field="*{mobileNo}"><br><br>
+		<button>Submit</button>
+	</form>
+</body>
+</html>
